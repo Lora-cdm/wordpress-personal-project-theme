@@ -1,0 +1,43 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Dark Block",
+	"settings": {},
+	"styles": {
+		"color": {
+			"background": "#1d3557",
+			"text": "#f1faee"
+		},
+		"elements": {
+			"link": {
+				"color": {
+					"text": "#a8dadc"
+				}
+			}
+		},
+		"blocks": {
+			"core/group": {
+				"color": {
+					"background": "#1d3557",
+					"text": "#f1faee"
+				},
+				"border": {
+					"color": "#a8dadc",
+					"style": "solid",
+					"width": "1px",
+					"radius": "0px"
+				}
+			},
+			"core/heading": {
+				"color": {
+					"text": "#f1faee"
+				}
+			},
+			"core/paragraph": {
+				"color": {
+					"text": "#f1faee"
+				}
+			}
+		}
+	}
+}
